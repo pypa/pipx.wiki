@@ -1,13 +1,11 @@
-# Common Package Installation Issues
-
 This page is to keep track of frequent user pitfalls when using pipx to install a package, and can be promoted to a link from the README eventually.
 
-## Contents
+# Contents
 
 * [Different name on pypi than elsewhere](#Different-name-on-pypi-than-elsewhere)
 * [Only python packages may be installed using pipx](#Only-python-packages-may-be-installed-using-pipx)
 
-## Different name on pypi than elsewhere
+# Different name on pypi than elsewhere
 When attempting to install a python package with a particular binary, remember that the project name or the binary name may be different than the package name on [PyPI](https://pypi.org/).  `pipx` needs the [PyPI](https://pypi.org/) name if no `--spec` option is given.
 
 __Example__
@@ -22,7 +20,7 @@ $ pipx install ranger-fm
 done! ✨ 🌟 ✨
 ```
 
-## Only python packages may be installed using pipx
+# Only python packages may be installed using pipx
 pipx can only install python packages.  If it can be found on [PyPI](https://pypi.org/) it is a package.  Otherwise, if the repository you're installing from has a file called `setup.py` it is most likely a python package.
 
 __Example__
