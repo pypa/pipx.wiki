@@ -1,3 +1,3 @@
 Welcome to the pipx wiki!
 
-* CommonPackageInstallationIssues
+* [[Common Package Installation Issues]]
